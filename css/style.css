@@ -1,0 +1,134 @@
+.logo{
+  max-width: 40px;
+}
+
+html, body {
+  height: 100%;
+}
+
+.card-text-bg{
+  background-color: rgb(177, 177, 177);
+}
+
+.renovations-row{
+  background-color: #d8d8d8;
+  padding: 2rem;
+}
+
+.restorations-row{
+  background-color:#d8d8d8;
+  padding: 2rem;
+}
+
+.excavations-row{
+  background-color: #d8d8d8;
+  padding: 2rem;
+}
+
+.scrolling-dots img {
+  width: 100px;
+  height: auto;
+}
+
+.hero-section-homepage{
+  max-width: 1750px;
+  padding: 250px;
+  background-image: url("../images/homepage-images/homepage-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-homepage-mobile{
+  max-width: 800px;
+  padding: 100px;
+  background-image: url("../images/homepage-images/homepage-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-review{
+  max-width: 1750px;
+  padding: 250px;
+  background-image: url("../images/reviews-images/reviews-hero\ .webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-review-mobile{
+  max-width: 800px;
+  padding: 100px;
+  background-image: url("../images/reviews-images/reviews-hero\ .webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-services{
+  max-width: 1750px;
+  padding: 250px;
+  background-image: url("../images/services-images/services-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-services-mobile{
+  max-width: 800px;
+  padding: 100px;
+  background-image: url("../images/services-images/services-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-showcase{
+  max-width: 1750px;
+  padding: 250px;
+  background-image: url("../images/showcase-images/showcase-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-section-showcase-mobile{
+  max-width: 800px;
+  padding: 100px;
+  background-image: url("../images/showcase-images/showcase-hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.profile-homepage{
+  max-width: 200px;
+  padding-bottom: 40px;
+}
+
+.service-sliders{
+  max-width: 190px;
+}
+
+.card {
+  height: 450px;
+}
+
+.card-body {
+  overflow: hidden;
+}
+
+.accordion-item{
+  background-color: black;
+}
+
+.img-set-w{
+  max-width: 130px;
+}
+
+.img-set-w-big{
+  max-width: 190px;
+  height: 175px;
+}
